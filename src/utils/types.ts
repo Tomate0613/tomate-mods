@@ -72,3 +72,4 @@ export type BodyFor<
   Method extends string = 'post',
 > = RequestBody<Paths[T], Method>;
 
+void 0
